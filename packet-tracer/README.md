@@ -14,7 +14,7 @@ The supplied `.pkz` archive was inspected. It contains a `.pka` file whose conte
 
 ## Upload steps
 
-1. Download the [wireless-router-client.pka file](https://github.com/nilkamalsaha/cisco-packet-tracer-wireless-router-project) from the conversation attachment provided by the project owner.
+1. Download the supplied Packet Tracer `.pka` attachment from the project owner's shared files, then rename it `wireless-router-client.pka`.
 2. Open this repository on GitHub and enter the `packet-tracer/` folder.
 3. Choose **Add file → Upload files**.
 4. Upload the file named `wireless-router-client.pka`.
