@@ -1,25 +1,17 @@
 # Packet Tracer Simulation File
 
-## Primary lab file
+## Available activity
 
-Upload the Packet Tracer activity as:
+The original Packet Tracer activity is committed at the repository root:
 
-`wireless-router-client.pka`
+[**Download wireless-router-client.pka**](../wireless-router-client.pka)
 
-The binary activity was supplied separately in the conversation and is not yet committed to this repository. It must be added to this folder through GitHub's **Add file → Upload files** interface.
+Open the downloaded file with Cisco Packet Tracer. GitHub may not preview binary files; use the raw download control on the file page.
 
-## About the supplied PKZ file
+## Why only one file?
 
-The supplied `.pkz` archive was inspected. It contains a `.pka` file whose contents are byte-for-byte identical to the separately supplied `.pka` file, plus a zero-byte `Untitled.png`. To avoid storing a redundant 7.7 MB copy in this repository, the recommended portfolio upload is the `.pka` file only.
+The supplied `.pkz` archive was previously inspected and contained a `.pka` matching the separately supplied activity, plus an empty image file. The repository therefore includes only the primary activity to avoid a redundant archive.
 
-## Upload steps
+## Verification
 
-1. Download the supplied Packet Tracer `.pka` attachment from the project owner's shared files, then rename it `wireless-router-client.pka`.
-2. Open this repository on GitHub and enter the `packet-tracer/` folder.
-3. Choose **Add file → Upload files**.
-4. Upload the file named `wireless-router-client.pka`.
-5. Commit the change to `main`.
-
-## Safety and verification
-
-Before sharing, open the file in Cisco Packet Tracer and verify the activity. Do not include passwords or private configuration data. The repository's validation checklist records expected tests; it does not claim that they passed until verified in the simulation.
+The activity is available, but its internal state and connectivity tests have not been independently executed. Use [the connectivity testing guide](../docs/06-connectivity-testing.md) to record actual results. Do not publish private credentials in screenshots or real network configuration exports.
