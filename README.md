@@ -14,7 +14,13 @@ This lab documents the setup of a small home network in Cisco Packet Tracer. It 
 
 The work is organized into three phases: physical connectivity, router and WLAN configuration, and client addressing/connectivity checks.
 
-> **Project note:** This repository contains original study notes and a lab walkthrough based on the exercise completed by the author. It is not an official Cisco publication. Packet Tracer simulation files and screenshots can be added in the folders shown below.
+> **Portfolio project:** Original study notes and a lab walkthrough accompanying the supplied Cisco Packet Tracer activity. This is an independent learning project, not an official Cisco publication. The activity file is available below; simulation test results remain to be verified.
+
+## Download the Packet Tracer activity
+
+[**Open or download wireless-router-client.pka**](wireless-router-client.pka)
+
+Open this file in Cisco Packet Tracer. GitHub may show a binary preview message; use the **Download raw file** button if needed. The activity is at the repository root, matching the actual uploaded location.
 
 ## Learning objectives
 
@@ -110,8 +116,9 @@ Mark each item only after confirming it in your own Packet Tracer simulation.
 │   ├── project-banner.svg
 │   ├── network-topology.svg
 │   └── screenshots/
-└── packet-tracer/
-    └── README.md
+├── packet-tracer/
+│   └── README.md
+└── wireless-router-client.pka
 ```
 
 ## Tools and concepts
@@ -121,6 +128,7 @@ Mark each item only after confirming it in your own Packet Tracer simulation.
 
 ## Further learning
 
+- Explore the [OSI model and packet journey](docs/08-osi-and-packet-journey.md).
 - Review [device connections](docs/02-device-connections.md) and identify each interface in the simulated topology.
 - Compare DHCP addressing on the wired clients and the wireless laptop.
 - Explain the role of the default gateway and how clients reach networks beyond their local subnet.
