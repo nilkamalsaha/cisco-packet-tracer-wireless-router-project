@@ -111,6 +111,7 @@ Mark each item only after confirming it in your own Packet Tracer simulation.
 │   ├── 05-dhcp-ip-addressing.md
 │   ├── 06-connectivity-testing.md
 │   ├── 07-troubleshooting.md
+│   ├── 08-osi-and-packet-journey.md
 │   └── source-attribution.md
 ├── assets/
 │   ├── project-banner.svg
