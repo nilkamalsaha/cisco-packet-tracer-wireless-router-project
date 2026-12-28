@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Home wireless network topology</title>
+<desc id="desc">Cable provider reaches splitter, cable modem and router. Router connects to two wired PCs and a wireless laptop; splitter also connects to television.</desc>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#17334f" flood-opacity=".12"/></filter>
+ <style>
+ .node{fill:#fff;stroke:#9bb2c9;stroke-width:3;filter:url(#shadow)} .router{fill:#e9f5ff;stroke:#2776b8;stroke-width:4;filter:url(#shadow)}
+ .label{font:700 25px Inter,Segoe UI,Arial,sans-serif;fill:#142d46}.sub{font:18px Inter,Segoe UI,Arial,sans-serif;fill:#59718a}
+ .line{fill:none;stroke:#2674ba;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.wireless{fill:none;stroke:#179b78;stroke-width:6;stroke-dasharray:13 12;stroke-linecap:round}
+ .tag{font:700 17px Inter,Segoe UI,Arial,sans-serif;fill:#1e6099}
+ </style>
+</defs>
+<rect width="1400" height="760" rx="24" fill="url(#panel)"/>
+<text x="70" y="70" class="label" font-size="32">HOME NETWORK TOPOLOGY</text><text x="70" y="105" class="sub">Logical connectivity overview • Packet Tracer lab</text>
+<!-- provider to splitter -->
+<rect x="540" y="135" width="320" height="78" rx="16" class="node"/><text x="700" y="181" text-anchor="middle" class="label">Internet / ISP</text>
+<path d="M700 213V260" class="line"/>
+<rect x="555" y="260" width="290" height="78" rx="16" class="node"/><text x="700" y="306" text-anchor="middle" class="label">Cable splitter</text>
+<!-- coax branches -->
+<path d="M555 299H290V388" class="line"/><path d="M845 299H1110V388" class="line"/>
+<text x="360" y="282" class="tag">Coaxial</text><text x="966" y="282" class="tag">Coaxial</text>
+<rect x="145" y="388" width="290" height="84" rx="16" class="node"/><text x="290" y="425" text-anchor="middle" class="label">Cable modem</text><text x="290" y="452" text-anchor="middle" class="sub">Port 0 • Coaxial</text>
+<rect x="965" y="388" width="290" height="84" rx="16" class="node"/><text x="1110" y="425" text-anchor="middle" class="label">Television</text><text x="1110" y="452" text-anchor="middle" class="sub">Port 0 • Coaxial</text>
+<!-- modem to router -->
+<path d="M290 472V548H700V570" class="line"/><text x="400" y="532" class="tag">Copper straight-through • Modem Port 1 → Router Internet</text>
+<!-- router -->
+<rect x="490" y="570" width="420" height="112" rx="20" class="router"/>
+<text x="700" y="615" text-anchor="middle" class="label">Home wireless router</text><text x="700" y="647" text-anchor="middle" class="sub">WAN gateway • DHCP server • 2.4 GHz WLAN</text>
+<!-- wired PCs -->
+<path d="M590 682V710H255V725M810 682V710H700V725" class="line"/>
+<rect x="90" y="680" width="330" height="66" rx="14" class="node"/><text x="255" y="720" text-anchor="middle" class="label">Office PC • Ethernet</text>
+<rect x="535" y="680" width="330" height="66" rx="14" class="node"/><text x="700" y="720" text-anchor="middle" class="label">Bedroom PC • Ethernet</text>
+<!-- wireless to laptop -->
+<path d="M910 625H1100V700" class="wireless"/>
+<rect x="970" y="700" width="340" height="46" rx="14" fill="#e8f8f2" stroke="#179b78" stroke-width="3"/><text x="1140" y="730" text-anchor="middle" class="label" font-size="21">Laptop • Wi-Fi</text>
+<text x="1022" y="604" class="tag" fill="#147a60">Wireless connection</text>
+</svg>
