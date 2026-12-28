@@ -107,6 +107,8 @@ Mark each item only after confirming it in your own Packet Tracer simulation.
 │   ├── 07-troubleshooting.md
 │   └── source-attribution.md
 ├── assets/
+│   ├── project-banner.svg
+│   ├── network-topology.svg
 │   └── screenshots/
 └── packet-tracer/
     └── README.md
