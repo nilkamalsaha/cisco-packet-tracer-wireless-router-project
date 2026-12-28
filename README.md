@@ -1,8 +1,6 @@
 # Cisco Packet Tracer: Configure a Wireless Router and Clients
 
-<p align="center">
-  <strong>A hands-on home-network configuration lab using Cisco Packet Tracer</strong>
-</p>
+<p align="center"><img src="assets/project-banner.svg" alt="Wireless Router Configuration — Cisco Packet Tracer project banner" width="100%"></p>
 
 <p align="center">
   <img alt="Cisco Packet Tracer" src="https://img.shields.io/badge/Tool-Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
@@ -30,27 +28,9 @@ The work is organized into three phases: physical connectivity, router and WLAN 
 
 ## Lab topology
 
-The logical layout is represented below. It is a documentation diagram, not a screenshot of the Packet Tracer workspace.
+The logical layout is shown below. This original diagram is for documentation and is not a screenshot of the Packet Tracer workspace.
 
-```mermaid
-flowchart TB
-    ISP[Internet / Cable provider]
-    SPLIT[Cable splitter]
-    MODEM[Cable modem]
-    TV[Television]
-    ROUTER[Home wireless router<br/>WAN · DHCP · Wi-Fi]
-    OFFICE[Office PC<br/>Ethernet]
-    BEDROOM[Bedroom PC<br/>Ethernet]
-    LAPTOP[Laptop<br/>2.4 GHz Wi-Fi]
-
-    ISP --> SPLIT
-    SPLIT -->|Coaxial| MODEM
-    SPLIT -->|Coaxial| TV
-    MODEM -->|Copper straight-through| ROUTER
-    ROUTER -->|Ethernet| OFFICE
-    ROUTER -->|Ethernet| BEDROOM
-    ROUTER -.->|Wireless| LAPTOP
-```
+<p align="center"><img src="assets/network-topology.svg" alt="Home network topology showing cable modem, splitter, wireless router, wired PCs and Wi-Fi laptop" width="100%"></p>
 
 ## Devices and connections
 
